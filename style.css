@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=1920&q=80") no-repeat center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(3px);
+}
+
+.container {
+    width: 380px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 0.7s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-top: 10px;
+    font-size: 17px;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.button-box {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.25s ease;
+}
+
+#searchBtn {
+    background: #00e0ff;
+    color: rgb(0, 0, 0);
+}
+
+#searchBtn:hover {
+    background: #01b6ce;
+    transform: scale(1.03);
+}
+
+#locationBtn {
+    background: #03ff75;
+    color: rgb(0, 0, 0);
+}
+
+#locationBtn:hover {
+    background: #00d965;
+    transform: scale(1.03);
+}
+
+.or {
+    color: white;
+    opacity: 0.7;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.result {
+    margin-top: 25px;
+    background: rgba(255, 255, 255, 0.17);
+    padding: 18px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.6;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    animation: fadeIn 0.4s ease-in;
+}
